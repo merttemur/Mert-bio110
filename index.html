@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>From Sensing to Sense-Making</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+    <nav class="slide-rail" aria-label="Slides">
+      <button data-jump="0" aria-label="Slide 1"></button>
+      <button data-jump="1" aria-label="Slide 2"></button>
+      <button data-jump="2" aria-label="Slide 3"></button>
+      <button data-jump="3" aria-label="Slide 4"></button>
+      <button data-jump="4" aria-label="Slide 5"></button>
+      <button data-jump="5" aria-label="Slide 6"></button>
+      <button data-jump="6" aria-label="Slide 7"></button>
+      <button data-jump="7" aria-label="Slide 8"></button>
+      <button data-jump="8" aria-label="Slide 9"></button>
+      <button data-jump="9" aria-label="Slide 10"></button>
+      <button data-jump="10" aria-label="Slide 11"></button>
+      <button data-jump="11" aria-label="Slide 12"></button>
+      <button data-jump="12" aria-label="Slide 13"></button>
+      <button data-jump="13" aria-label="Slide 14"></button>
+      <button data-jump="14" aria-label="Slide 15"></button>
+      <button data-jump="15" aria-label="Slide 16"></button>
+      <button data-jump="16" aria-label="Slide 17"></button>
+      <button data-jump="17" aria-label="Slide 18"></button>
+      <button data-jump="18" aria-label="Slide 19"></button>
+      <button data-jump="19" aria-label="Slide 20"></button>
+    </nav>
+
+    <main id="deck" tabindex="-1">
+      <section class="slide hero" data-title="Title">
+        <div class="hero-copy">
+          <p class="eyebrow">Sensors 2026 | Wearable biosensors + edge LLMs</p>
+          <h1>From Sensing to Sense-Making</h1>
+          <p class="lede">A framework for on-person intelligence that turns noisy physiological signals into timely, trustworthy decisions.</p>
+          <div class="meta-strip">
+            <span>Brunye, Petrimoulx, Cantelon</span>
+            <span>Sensors 26(7), 2034</span>
+            <span>DOI: 10.3390/s26072034</span>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Layered wearable AI pipeline">
+          <div class="signal-orbit">
+            <span>HRV</span>
+            <span>EDA</span>
+            <span>IMU</span>
+            <span>PPG</span>
+          </div>
+          <div class="core-node">
+            <span class="node-small">biosensors</span>
+            <strong>Sense-Making</strong>
+            <span class="node-small">edge reasoning</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide split" data-title="Why it matters">
+        <div>
+          <p class="eyebrow">The bottleneck changed</p>
+          <h2>Wearables collect plenty of data. The hard part is interpretation.</h2>
+          <p class="body-large">In high-stakes environments, users rarely have the time or attention to interpret raw sensor streams, readiness scores, and threshold alarms.</p>
+        </div>
+        <div class="metric-grid">
+          <article><strong>Continuous</strong><span>physiological and behavioral streams outside the lab</span></article>
+          <article><strong>Noisy</strong><span>motion, sweat, poor contact, and environment affect validity</span></article>
+          <article><strong>Urgent</strong><span>decisions happen under time pressure and competing goals</span></article>
+          <article><strong>Contextual</strong><span>the same signal can mean different things in different tasks</span></article>
+        </div>
+      </section>
+
+      <section class="slide problem" data-title="Problem">
+        <div class="section-head">
+          <p class="eyebrow">Research problem</p>
+          <h2>How can wearable biosensors become decision-support partners?</h2>
+        </div>
+        <div class="problem-board">
+          <article>
+            <span class="tag blue">Signal ambiguity</span>
+            <p>A high heart rate might reflect stress, exercise, heat, dehydration, or task demand.</p>
+          </article>
+          <article>
+            <span class="tag rose">Field degradation</span>
+            <p>Poor contact, sweat, motion, temperature, and noise can distort measurements.</p>
+          </article>
+          <article>
+            <span class="tag amber">Decision timing</span>
+            <p>The system must choose whether to alert, defer, ask for context, log silently, or abstain.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="slide claim" data-title="Main claim">
+        <div class="quote-block">
+          <p class="eyebrow">Main claim</p>
+          <h2>Local, uncertainty-aware reasoning is an architectural prerequisite for trustworthy augmentation.</h2>
+        </div>
+        <div class="claim-grid">
+          <article><strong>Local</strong><span>works when networks are unavailable, contested, or too slow</span></article>
+          <article><strong>Uncertainty-aware</strong><span>carries confidence, drift, and abstention forward</span></article>
+          <article><strong>Attention-aware</strong><span>intervenes only when evidence and timing justify it</span></article>
+        </div>
+      </section>
+
+      <section class="slide methods" data-title="Methodology">
+        <div>
+          <p class="eyebrow">Methodology</p>
+          <h2>A Perspective article and conceptual synthesis</h2>
+          <p class="body-large">The paper does not present a new experiment, clinical trial, or dataset. It synthesizes research into a layered technical framework and research agenda.</p>
+        </div>
+        <div class="stack-list">
+          <span>Wearable biosensors</span>
+          <span>Edge computing</span>
+          <span>TinyML</span>
+          <span>Probabilistic inference</span>
+          <span>Local and open-weight LLMs</span>
+          <span>Human-automation interaction</span>
+          <span>Cognitive engineering</span>
+          <span>AI governance and privacy</span>
+        </div>
+      </section>
+
+      <section class="slide figure-slide" data-title="Paper Figure 1">
+        <div class="section-head">
+          <p class="eyebrow">Paper Figure 1</p>
+          <h2>Conceptual framework for an on-person cognitive co-pilot</h2>
+        </div>
+        <div class="figure-layout">
+          <figure>
+            <img src="figure1_pipeline.png" alt="Original Figure 1 pipeline from the paper">
+          </figure>
+          <div class="figure-notes">
+            <article><strong>Top-to-bottom flow</strong><span>environment and tasks, biosensing, state estimation, insight generation, action</span></article>
+            <article><strong>Feedback loop</strong><span>context injection, user override, natural-language querying, calibration</span></article>
+            <article><strong>Core design goal</strong><span>promote appropriate reliance without removing human control</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide pipeline-slide" data-title="Visual pipeline">
+        <div class="section-head">
+          <p class="eyebrow">Simplified pipeline</p>
+          <h2>From sensor streams to action</h2>
+        </div>
+        <div class="pipeline">
+          <article class="layer l1">
+            <span>01</span>
+            <h3>Multimodal sensing</h3>
+            <p>Wearables, e-textiles, eye tracking, task context, and signal-quality metadata.</p>
+          </article>
+          <article class="layer l2">
+            <span>02</span>
+            <h3>Signal-to-state</h3>
+            <p>Probabilistic estimates of fatigue, heat strain, alertness, stress, and hydration.</p>
+          </article>
+          <article class="layer l3">
+            <span>03</span>
+            <h3>State-to-insight</h3>
+            <p>Local grounded LLM synthesis using task goals, history, policies, and guardrails.</p>
+          </article>
+          <article class="layer l4">
+            <span>04</span>
+            <h3>Insight-to-action</h3>
+            <p>Haptic, visual, auditory, or multimodal cues with recommendation and rationale.</p>
+          </article>
+        </div>
+        <div class="loop-line">Human feedback and control loop preserves autonomy and calibrates trust.</div>
+      </section>
+
+      <section class="slide layer-detail" data-title="Layer 1">
+        <div>
+          <p class="eyebrow">Layer 1</p>
+          <h2>Multimodal sensing</h2>
+          <p class="body-large">The sensing layer must track signal quality, not only sensor values.</p>
+        </div>
+        <div class="chip-cloud">
+          <span>PPG</span><span>HRV</span><span>EDA</span><span>Skin temperature</span><span>Respiration</span><span>EEG</span><span>IMU</span><span>Eye tracking</span><span>E-textiles</span><span>Biochemical signals</span>
+        </div>
+        <aside class="callout">Layer 1 output should include observations plus contact quality, artifact flags, missingness, and environmental interference.</aside>
+      </section>
+
+      <section class="slide layer-detail state" data-title="Layer 2">
+        <div>
+          <p class="eyebrow">Layer 2</p>
+          <h2>Probabilistic state estimates</h2>
+          <p class="body-large">The system converts raw signals into uncertain estimates of latent user state.</p>
+        </div>
+        <div class="state-panel">
+          <div><span>Fatigue</span><strong>High</strong></div>
+          <div><span>Heat strain</span><strong>Elevated</strong></div>
+          <div><span>Alertness</span><strong>Low</strong></div>
+          <div><span>Hydration</span><strong>Risk</strong></div>
+        </div>
+        <aside class="callout">A safe system needs confidence intervals, drift indicators, and the ability to say: insufficient evidence.</aside>
+      </section>
+
+      <section class="slide layer-detail insight" data-title="Layer 3">
+        <div>
+          <p class="eyebrow">Layer 3</p>
+          <h2>From states to insights</h2>
+          <p class="body-large">Local LLMs should synthesize structured evidence rather than directly guessing from raw physiology.</p>
+        </div>
+        <div class="insight-diagram">
+          <div class="input-stack"><span>state</span><span>uncertainty</span><span>task phase</span><span>policy</span></div>
+          <div class="reasoner">Grounded local reasoning</div>
+          <div class="output-stack"><span>options</span><span>tradeoffs</span><span>rationale</span><span>audit trail</span></div>
+        </div>
+        <aside class="callout">Guardrails matter: retrieval, tool checks, strict schemas, refusal behavior, and bounded generation.</aside>
+      </section>
+
+      <section class="slide layer-detail action" data-title="Layer 4">
+        <div>
+          <p class="eyebrow">Layer 4</p>
+          <h2>From insight to action</h2>
+          <p class="body-large">The right answer is not always an alert. Silence, delay, or abstention can be safer.</p>
+        </div>
+        <div class="decision-row">
+          <article><strong>Alert</strong><span>evidence is strong and timing is safe</span></article>
+          <article><strong>Defer</strong><span>risk exists but attention is occupied</span></article>
+          <article><strong>Query</strong><span>more context is needed</span></article>
+          <article><strong>Abstain</strong><span>uncertainty is too high</span></article>
+        </div>
+      </section>
+
+      <section class="slide copilot" data-title="Co-pilot">
+        <div class="section-head">
+          <p class="eyebrow">Cognitive co-pilot</p>
+          <h2>A bounded reasoning partner, not a replacement for judgment</h2>
+        </div>
+        <div class="copilot-grid">
+          <article><strong>Reduces interpretive burden</strong><span>turns uncertain signals into structured, actionable guidance</span></article>
+          <article><strong>Preserves autonomy</strong><span>supports user control, feedback, thresholds, and override</span></article>
+          <article><strong>Calibrates trust</strong><span>explains confidence, timing, and rationale without overclaiming</span></article>
+        </div>
+      </section>
+
+      <section class="slide tech" data-title="Technology">
+        <div>
+          <p class="eyebrow">Recent technological advancements</p>
+          <h2>Why the framework is becoming feasible now</h2>
+        </div>
+        <div class="tech-map">
+          <article><span class="tag blue">Sensing</span><strong>Mature wearable streams</strong><p>Higher quality physiological and behavioral monitoring outside the lab.</p></article>
+          <article><span class="tag green">Efficiency</span><strong>TinyML and edge AI</strong><p>Compact models run under tight power and latency budgets.</p></article>
+          <article><span class="tag violet">Reasoning</span><strong>Open-weight local LLMs</strong><p>Compressed, retrieval-bounded models can synthesize context locally.</p></article>
+          <article><span class="tag amber">Privacy</span><strong>Federated and secure learning</strong><p>Data exposure can be reduced through local processing and protected updates.</p></article>
+        </div>
+      </section>
+
+      <section class="slide deployment" data-title="Deployment">
+        <div>
+          <p class="eyebrow">Example architecture</p>
+          <h2>Split computation across wearable and companion devices</h2>
+        </div>
+        <div class="device-flow">
+          <article><span>Wearable</span><strong>continuous sensing</strong><p>short-window features, quality summaries, minimal bandwidth</p></article>
+          <article><span>Companion device</span><strong>state estimation</strong><p>personalized models, drift flags, recurring updates</p></article>
+          <article><span>Local reasoning</span><strong>event-triggered LLM</strong><p>retrieval, guardrails, recommendation, rationale</p></article>
+        </div>
+      </section>
+
+      <section class="slide walkthrough" data-title="Walkthroughs">
+        <div class="section-head">
+          <p class="eyebrow">Example outcomes</p>
+          <h2>Recommend, defer, or abstain</h2>
+        </div>
+        <div class="outcome-grid">
+          <article class="good"><strong>Recommend</strong><p>Heat-strain risk is elevated with sufficient confidence; suggest cooling/rest at the next feasible task boundary.</p></article>
+          <article class="warn"><strong>Defer</strong><p>Workload or stress is elevated, but the user is in a critical task phase; avoid interrupting.</p></article>
+          <article class="stop"><strong>Abstain</strong><p>Signal quality is poor or uncertainty is too high; request sensor adjustment or continue monitoring.</p></article>
+        </div>
+      </section>
+
+      <section class="slide limitations" data-title="Limitations">
+        <div>
+          <p class="eyebrow">Practical limitations</p>
+          <h2>Deployment constraints remain substantial</h2>
+        </div>
+        <div class="risk-matrix">
+          <article><strong>User variability</strong><span>baselines differ across people and change over time</span></article>
+          <article><strong>Distribution shift</strong><span>training data may not match heat, motion, fatigue, altitude, or stress conditions</span></article>
+          <article><strong>Missing data</strong><span>contaminated and incomplete streams are normal in the field</span></article>
+          <article><strong>Resource limits</strong><span>battery, memory, bandwidth, thermal load, and latency constrain design</span></article>
+        </div>
+      </section>
+
+      <section class="slide governance" data-title="Governance">
+        <div>
+          <p class="eyebrow">Governance, privacy, autonomy</p>
+          <h2>Local processing reduces risk, but does not remove it</h2>
+        </div>
+        <div class="governance-layout">
+          <article><strong>Data questions</strong><span>ownership, access, consent, retention, and permitted uses</span></article>
+          <article><strong>Technical protections</strong><span>data minimization, secure enclaves, access control, audit logs, differential privacy</span></article>
+          <article><strong>Human protections</strong><span>clear explanations, override, opt-out paths where feasible, and graded control</span></article>
+        </div>
+      </section>
+
+      <section class="slide outlook" data-title="Future">
+        <div class="section-head">
+          <p class="eyebrow">Future outlook</p>
+          <h2>Progress must be measured by human-system performance</h2>
+        </div>
+        <div class="timeline">
+          <article><span>01</span><strong>Validate sensors in real conditions</strong><p>motion, heat, sweat, poor contact, interference</p></article>
+          <article><span>02</span><strong>Evaluate robustness</strong><p>distribution shift, user variability, drift awareness</p></article>
+          <article><span>03</span><strong>Calibrate uncertainty</strong><p>confidence, abstention, quality-aware metrics</p></article>
+          <article><span>04</span><strong>Measure human outcomes</strong><p>workload, decision quality, trust, reliance, skill retention</p></article>
+        </div>
+      </section>
+
+      <section class="slide closing" data-title="Close">
+        <div>
+          <p class="eyebrow">Take-home message</p>
+          <h2>The future of wearable biosensors is sense-making.</h2>
+          <p class="lede">The paper is a roadmap for trustworthy on-person cognitive co-pilots that preserve uncertainty, privacy, and human autonomy while improving decisions.</p>
+        </div>
+        <div class="closing-points">
+          <span>Not just data display</span>
+          <span>Context-aware support</span>
+          <span>Local edge reasoning</span>
+          <span>Uncertainty preserved</span>
+        </div>
+      </section>
+
+      <section class="slide references" data-title="References">
+        <div>
+          <p class="eyebrow">References and disclosure</p>
+          <h2>Sources</h2>
+        </div>
+        <div class="reference-list">
+          <p>Brunye, T. T., Petrimoulx, M. V., &amp; Cantelon, J. A. (2026). <em>From Sensing to Sense-Making: A Framework for On-Person Intelligence with Wearable Biosensors and Edge LLMs.</em> Sensors, 26(7), 2034. https://doi.org/10.3390/s26072034</p>
+          <p>PubMed record: https://pubmed.ncbi.nlm.nih.gov/41977819/</p>
+          <p>MDPI article page: https://www.mdpi.com/1424-8220/26/7/2034</p>
+          <p>Course assignment file consulted: Project Assignment Topics.pdf</p>
+          <p>AI assistance disclosure: this web presentation was drafted and formatted with AI assistance(ChatGPT Codex).</p>
+        </div>
+      </section>
+    </main>
+
+    <div class="controls" aria-label="Presentation controls">
+      <button id="prev" title="Previous slide" aria-label="Previous slide">&lt;</button>
+      <span id="counter">1 / 20</span>
+      <button id="next" title="Next slide" aria-label="Next slide">&gt;</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
